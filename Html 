@@ -1,0 +1,72 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KF-MULTI SERVICES - Électricité et Climatisation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            background-color: white;
+            margin: 20px auto;
+            max-width: 800px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #007BFF;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KF-MULTI SERVICES</h1>
+    <p>Votre Expert en Électricité et Climatisation à Domicile!</p>
+</header>
+
+<section>
+    <h2>Nos Services</h2>
+    <ul>
+        <li>Installation et Dépannage Électrique</li>
+        <li>Éclairage, Électronique et Climatisation</li>
+        <li>Transformez Votre Habitat avec Nos Solutions Électriques et Climatiques!</li>
+        <li>Entretien des Chantiers en Fin de Construction</li>
+    </ul>
+
+    <h3>Description de Nos Services</h3>
+    <p><strong>KF-MULTI SERVICES TECHNIQUES</strong>, votre partenaire de confiance pour tous vos besoins en électricité et climatisation. Que ce soit pour l'installation, le dépannage ou l'éclairage dans votre bâtiment, notre équipe d'experts est à votre disposition.</p>
+
+    <p>Nous proposons également des services d'électronique TV et d'installation IPTV, y compris CANAL +, pour que vous puissiez profiter de vos programmes préférés sans souci. Contactez-nous dès aujourd'hui pour un service rapide et efficace!</p>
+
+    <h3>Contactez-Nous</h3>
+    <p>Téléphone : +225 0758528040</p>
+    <p>Email : <a href="mailto:kkfalane@gmail.com">kkfalane@gmail.com</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 KF-MULTI SERVICES. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
+```
