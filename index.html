@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09111e">
+  <title>OPTIMUS.CORPORATION | Climatisation, électricité et sécurité à Abidjan</title>
+  <meta name="description" content="OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE : installation, entretien et dépannage en climatisation, électricité, radio-TV et vidéosurveillance à Abidjan.">
+  <meta name="keywords" content="climatisation Abidjan, électricien Abidjan, réparation TV Abidjan, caméra surveillance Abidjan, OPTIMUS.CORPORATION, KF-MULTISERVICESTECHNIQUE">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="CI-AB">
+  <meta name="geo.placename" content="Abidjan, Côte d'Ivoire">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CI">
+  <meta property="og:site_name" content="OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE">
+  <meta property="og:title" content="OPTIMUS.CORPORATION | Services techniques à Abidjan">
+  <meta property="og:description" content="Installations, entretien et dépannage en climatisation, électricité, radio-TV et caméras de surveillance à Abidjan. Contact WhatsApp : 07 58 52 80 40.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE",
+    "description": "Installations, entretien et dépannage en froid climatisation, électricité bâtiment, électronique radio-TV et caméras de surveillance à Abidjan.",
+    "email": "Optimus.corporation4@gmail.com",
+    "telephone": "+2250758528040",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abidjan",
+      "addressRegion": "Lagunes",
+      "addressCountry": "CI"
+    },
+    "areaServed": ["Abidjan", "Treichville", "Marcory", "Cocody", "Koumassi", "Plateau", "Yopougon", "Port-Bouët"],
+    "openingHours": ["Mo-Sa 08:00-18:30"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Prestations techniques",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Froid & climatisation — entretien et dépannage (CLIM-01)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Froid & climatisation — installation (CLIM-02)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Électricité bâtiment — dépannage et sécurité (ELEC-01)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Électricité bâtiment — installation et rénovation (ELEC-02)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Électronique radio-TV — diagnostic et réparation (RTV-01)"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Caméras de surveillance — installation et suivi (CAM-01)"}}
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy-950: #09111e;
+      --navy-900: #0f1b2e;
+      --navy-800: #1b365d;
+      --teal-700: #0f4c5c;
+      --blue-500: #2b7de9;
+      --green-700: #15803d;
+      --green-800: #166534;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-900: #0f172a;
+      --white: #fff;
+      --radius: 10px;
+      --shadow: 0 8px 24px rgb(15 23 42 / 8%);
+      --container: 1140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      color: var(--slate-900);
+      background: var(--white);
+      font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid var(--blue-500);
+      outline-offset: 3px;
+    }
+    .container { width: min(100% - 2.5rem, var(--container)); margin-inline: auto; }
+    .skip-link {
+      position: absolute;
+      z-index: 1000;
+      top: .5rem;
+      left: .5rem;
+      padding: .7rem 1rem;
+      color: var(--white);
+      background: var(--navy-900);
+      border-radius: 5px;
+      transform: translateY(-160%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .topbar { color: var(--slate-200); background: var(--navy-950); font-size: .85rem; }
+    .topbar-inner, .topbar-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; }
+    .topbar-inner { justify-content: space-between; padding-block: .55rem; }
+    .topbar-links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--white); font-weight: 600; text-decoration: none; }
+    .topbar-links a:hover { text-decoration: underline; }
+    .wa-badge {
+      padding: .1rem .5rem;
+      color: #86efac;
+      background: rgb(34 197 94 / 16%);
+      border: 1px solid rgb(134 239 172 / 35%);
+      border-radius: 999px;
+      font-size: .74rem;
+      font-weight: 700;
+    }
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      background: rgb(255 255 255 / 97%);
+      border-bottom: 1px solid var(--slate-200);
+      backdrop-filter: blur(8px);
+    }
+    .header-inner { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: flex; min-width: 0; align-items: center; gap: .7rem; text-decoration: none; }
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      place-items: center;
+      background: var(--navy-900);
+      border-radius: 6px;
+    }
+    .brand-copy { display: flex; min-width: 0; flex-direction: column; line-height: 1.2; }
+    .brand-title { overflow: hidden; color: var(--navy-900); font-size: 1rem; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; }
+    .brand-sub { overflow: hidden; color: var(--teal-700); font-size: .7rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .nav-list { display: flex; align-items: center; gap: 1.1rem; margin: 0; padding: 0; list-style: none; }
+    .nav-list a { color: var(--slate-700); font-size: .9rem; font-weight: 650; text-decoration: none; }
+    .nav-list a:not(.btn):hover { color: var(--navy-800); text-decoration: underline; text-underline-offset: 4px; }
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy-900);
+      background: var(--slate-100);
+      border: 1px solid var(--slate-300);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .btn {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      padding: .65rem 1.1rem;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      font-size: .92rem;
+      font-weight: 750;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color .15s ease, transform .1s ease;
+      cursor: pointer;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { color: var(--white); background: var(--navy-800); }
+    .btn-primary:hover { background: var(--navy-900); }
+    .btn-whatsapp { color: var(--white); background: var(--green-700); }
+    .btn-whatsapp:hover { background: var(--green-800); }
+    .btn-outline { color: var(--navy-900); background: var(--white); border-color: var(--slate-300); }
+    .btn-outline:hover { background: var(--slate-100); }
+    .btn-light { color: var(--white); background: rgb(255 255 255 / 8%); border-color: rgb(255 255 255 / 35%); }
+    .btn-light:hover { background: rgb(255 255 255 / 16%); }
+    .hero {
+      padding: 3.7rem 0 4rem;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--navy-950), var(--navy-800) 65%, var(--teal-700));
+      border-bottom: 4px solid var(--blue-500);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .9fr; align-items: center; gap: 2rem; }
+    .hero-kicker {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: .3rem .7rem;
+      color: #bfdbfe;
+      background: rgb(43 125 233 / 20%);
+      border: 1px solid rgb(147 197 253 / 40%);
+      border-radius: 5px;
+      font-size: .78rem;
+      font-weight: 750;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0 0 1rem; font-size: clamp(1.9rem, 3.6vw, 2.8rem); line-height: 1.16; letter-spacing: -.02em; }
+    .hero-lead { max-width: 62ch; margin: 0 0 1.4rem; color: var(--slate-200); font-size: 1.05rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.7rem; }
+    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; padding-top: 1.15rem; border-top: 1px solid rgb(255 255 255 / 18%); }
+    .spec-item strong, .spec-item span { display: block; }
+    .spec-item strong { font-size: .94rem; }
+    .spec-item span { color: var(--slate-300); font-size: .8rem; }
+    .hero-panel { padding: 1.35rem; color: var(--slate-900); background: var(--white); border-top: 5px solid var(--blue-500); border-radius: var(--radius); box-shadow: 0 20px 40px rgb(0 0 0 / 25%); }
+    .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .85rem; padding-bottom: .7rem; border-bottom: 1px solid var(--slate-200); }
+    .panel-heading h2 { margin: 0; color: var(--navy-900); font-size: 1rem; }
+    .panel-tag, .service-code { padding: .17rem .5rem; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .74rem; font-weight: 800; }
+    .panel-tag { color: var(--navy-800); background: var(--slate-100); border: 1px solid var(--slate-300); white-space: nowrap; }
+    .pole-list { display: grid; gap: .55rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+    .pole-list li { padding: .6rem .7rem; background: var(--slate-50); border: 1px solid var(--slate-200); border-left: 4px solid var(--navy-800); border-radius: 5px; }
+    .pole-list li:nth-child(2) { border-left-color: var(--teal-700); }
+    .pole-list li:nth-child(3) { border-left-color: var(--blue-500); }
+    .pole-list li:nth-child(4) { border-left-color: var(--slate-600); }
+    .pole-list strong, .pole-list span { display: block; }
+    .pole-list strong { color: var(--navy-900); font-size: .88rem; }
+    .pole-list span { color: var(--slate-600); font-size: .79rem; }
+    .section { padding: 4rem 0; scroll-margin-top: 88px; }
+    .section-alt { background: var(--slate-50); border-block: 1px solid var(--slate-200); }
+    .section-head { max-width: 700px; margin-bottom: 2rem; }
+    .eyebrow { display: block; margin-bottom: .3rem; color: var(--teal-700); font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .section-head h2 { margin: 0 0 .55rem; color: var(--navy-900); font-size: clamp(1.5rem, 2.7vw, 2rem); line-height: 1.25; }
+    .section-head p { margin: 0; color: var(--slate-600); }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.4rem; }
+    .filter-btn { min-height: 42px; padding: .5rem .85rem; color: var(--slate-700); background: var(--white); border: 1px solid var(--slate-300); border-radius: 5px; font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
+    .filter-btn:hover { border-color: var(--navy-800); }
+    .filter-btn[aria-pressed="true"] { color: var(--white); background: var(--navy-900); border-color: var(--navy-900); }
+    .catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+    .service-card { display: flex; flex-direction: column; justify-content: space-between; padding: 1.2rem; background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius); box-shadow: 0 1px 3px rgb(15 23 42 / 7%); }
+    .service-card[hidden] { display: none; }
+    .service-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .75rem; }
+    .service-code { color: var(--white); background: var(--navy-900); white-space: nowrap; }
+    .service-category { color: var(--teal-700); font-size: .77rem; font-weight: 750; text-align: right; }
+    .service-card h3 { margin: 0 0 .5rem; color: var(--navy-900); font-size: 1.05rem; line-height: 1.3; }
+    .service-card p { margin: 0 0 .8rem; color: var(--slate-600); font-size: .9rem; }
+    .checklist { display: grid; gap: .3rem; margin: 0 0 1rem; padding: 0; color: var(--slate-700); font-size: .84rem; list-style: none; }
+    .checklist li::before { content: "✓ "; color: var(--green-700); font-weight: 900; }
+    .service-footer { display: flex; align-items: center; justify-content: space-between; gap: .65rem; margin-top: auto; padding-top: .8rem; border-top: 1px solid var(--slate-200); }
+    .price-label { color: var(--slate-600); font-size: .76rem; font-weight: 700; }
+    .price-label strong { display: block; color: var(--navy-900); font-size: .88rem; }
+    .service-footer .btn { padding-inline: .75rem; font-size: .82rem; }
+    .docs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .doc-card { overflow: hidden; background: var(--white); border: 1px solid var(--slate-300); border-radius: var(--radius); box-shadow: 0 1px 3px rgb(15 23 42 / 7%); }
+    .doc-head { padding: .85rem 1.1rem; color: var(--white); background: var(--navy-800); }
+    .doc-card:nth-child(2) .doc-head { background: var(--teal-700); }
+    .doc-head h3 { margin: 0; font-size: 1rem; }
+    .doc-body { padding: 1.1rem; }
+    .doc-body p { margin: 0 0 .8rem; color: var(--slate-600); font-size: .9rem; }
+    .doc-body ul { display: grid; gap: .35rem; margin: 0; padding-left: 1.1rem; color: var(--slate-700); font-size: .86rem; }
+    .wizard-layout { display: grid; grid-template-columns: 1.1fr .9fr; align-items: start; gap: 1.4rem; }
+    .wizard-form, .preview-card { padding: 1.35rem; border-radius: var(--radius); box-shadow: var(--shadow); }
+    .wizard-form { background: var(--white); border: 1px solid var(--slate-200); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+    .form-group { margin-bottom: .9rem; }
+    .form-group label { display: block; margin-bottom: .3rem; color: var(--navy-900); font-size: .87rem; font-weight: 750; }
+    .form-control { width: 100%; min-height: 44px; padding: .6rem .75rem; color: var(--slate-900); background: var(--white); border: 1px solid var(--slate-300); border-radius: 5px; font: inherit; font-size: .93rem; }
+    textarea.form-control { min-height: 94px; resize: vertical; }
+    .form-help { margin: .25rem 0 0; color: var(--slate-600); font-size: .78rem; }
+    .preview-card { color: var(--white); background: var(--navy-900); }
+    .preview-card h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+    .preview-card .hint { margin: 0 0 .9rem; color: var(--slate-300); font-size: .83rem; }
+    .message-preview { min-height: 160px; margin: 0 0 1rem; padding: .9rem; color: #111b21; background: #dcf8c6; border-left: 4px solid var(--green-700); border-radius: 8px; font-size: .86rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .preview-actions { display: grid; gap: .55rem; }
+    .copy-feedback { min-height: 1.3rem; margin: .35rem 0 0; color: #86efac; font-size: .82rem; font-weight: 700; }
+    .zones-wrap { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .zone-pill { padding: .32rem .7rem; color: var(--navy-900); background: var(--white); border: 1px solid var(--slate-300); border-radius: 999px; font-size: .83rem; font-weight: 650; }
+    .contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.25rem; }
+    .contact-card { padding: 1.3rem; background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius); }
+    .contact-card h3 { margin: 0 0 .4rem; color: var(--navy-900); font-size: 1.05rem; }
+    .contact-card p { margin: 0 0 .8rem; color: var(--slate-600); font-size: .92rem; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: .65rem; }
+    .site-footer { padding: 2.5rem 0 1.2rem; color: var(--slate-300); background: var(--navy-950); font-size: .88rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgb(255 255 255 / 12%); }
+    .footer-grid h2 { margin: 0 0 .6rem; color: var(--white); font-size: .98rem; }
+    .footer-grid p { margin: 0; }
+    .footer-list { display: grid; gap: .35rem; margin: 0; padding: 0; list-style: none; }
+    .footer-list a { color: var(--slate-300); text-decoration: none; }
+    .footer-list a:hover { color: var(--white); text-decoration: underline; }
+    .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; padding-top: 1rem; color: var(--slate-300); font-size: .8rem; }
+    @media (max-width: 960px) {
+      .hero-grid, .wizard-layout, .contact-grid { grid-template-columns: 1fr; }
+      .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .menu-toggle { display: inline-flex; }
+      .site-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: .9rem 1.25rem 1rem; background: var(--white); border-bottom: 2px solid var(--navy-800); box-shadow: var(--shadow); }
+      .site-nav.is-open { display: block; }
+      .nav-list { align-items: stretch; flex-direction: column; gap: .35rem; }
+      .nav-list a:not(.btn) { display: block; padding: .55rem .35rem; border-bottom: 1px solid var(--slate-100); }
+      .docs-grid, .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container { width: min(100% - 2rem, var(--container)); }
+      .topbar-inner { align-items: flex-start; }
+      .topbar-links { gap: .35rem .8rem; }
+      .wa-badge { display: none; }
+      .brand-title { font-size: .9rem; }
+      .brand-sub { font-size: .64rem; }
+      .hero { padding: 2.5rem 0 2.8rem; }
+      .hero-specs, .catalog-grid, .footer-grid { grid-template-columns: 1fr; }
+      .section { padding: 3rem 0; }
+      .service-footer { align-items: stretch; flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .hero-panel { padding: 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Abidjan, Côte d'Ivoire · Particuliers, commerces et chantiers</span>
+      <div class="topbar-links">
+        <a href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%2C%20je%20souhaite%20un%20renseignement%20technique." target="_blank" rel="noopener noreferrer" aria-label="Contacter OPTIMUS.CORPORATION sur WhatsApp au 07 58 52 80 40">
+          WhatsApp : 07 58 52 80 40 <span class="wa-badge">Écrit ou vocal</span>
+        </a>
+        <a href="mailto:Optimus.corporation4@gmail.com">Optimus.corporation4@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Accueil OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="13" fill="#2b7de9"/>
+            <path d="M5 11H27L22 14.5H5V11Z" fill="#fff"/>
+            <path d="M5 17H27L22 20.5H5V17Z" fill="#bfdbfe"/>
+            <path d="M7 23H25L21 26H7V23Z" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-title">OPTIMUS.CORPORATION</span>
+          <span class="brand-sub">by KF-MULTISERVICESTECHNIQUE</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Ouvrir le menu de navigation">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </button>
+      <nav class="site-nav" id="primaryNav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#catalogue">Prestations</a></li>
+          <li><a href="#tracabilite">Suivi</a></li>
+          <li><a href="#demande-devis">Demande de devis</a></li>
+          <li><a href="#zones">Zones</a></li>
+          <li><a class="btn btn-whatsapp" href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%2C%20je%20souhaite%20planifier%20une%20intervention." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section class="hero" id="accueil" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Intervention terrain et atelier technique · Abidjan</span>
+          <h1 id="hero-heading">Des solutions techniques fiables pour votre habitat et vos locaux</h1>
+          <p class="hero-lead"><strong>OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE</strong> accompagne particuliers, commerces et entreprises en <strong>froid et climatisation</strong>, <strong>électricité bâtiment</strong>, <strong>électronique radio-TV</strong> et <strong>vidéosurveillance</strong>.</p>
+          <div class="hero-actions">
+            <a class="btn btn-whatsapp" href="#demande-devis">Préparer une demande WhatsApp</a>
+            <a class="btn btn-light" href="#catalogue">Voir les prestations</a>
+          </div>
+          <div class="hero-specs">
+            <div class="spec-item"><strong>4 pôles techniques</strong><span>Climatisation, électricité, radio-TV et sécurité</span></div>
+            <div class="spec-item"><strong>Suivi documenté</strong><span>Fiche terrain et reçu d'atelier numérotés</span></div>
+            <div class="spec-item"><strong>Contact direct</strong><span>WhatsApp au 07 58 52 80 40</span></div>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Synthèse de nos pôles d'activité">
+          <div class="panel-heading"><h2>Nos pôles d'intervention</h2><span class="panel-tag">ABIDJAN · CI</span></div>
+          <ul class="pole-list">
+            <li><strong>Froid & climatisation</strong><span>Pose de splits, entretien, débouchage, recherche de fuite et recharge de gaz.</span></li>
+            <li><strong>Électricité bâtiment</strong><span>Dépannage, tableaux, mise à la terre, protections et câblage neuf.</span></li>
+            <li><strong>Électronique radio-TV</strong><span>Diagnostic atelier, réparation TV et pose de supports muraux.</span></li>
+            <li><strong>Caméras de surveillance</strong><span>Installation intérieure et extérieure, avec consultation à distance.</span></li>
+          </ul>
+          <a class="btn btn-outline" style="width:100%" href="mailto:Optimus.corporation4@gmail.com?subject=Demande%20de%20devis%20-%20OPTIMUS.CORPORATION">Demander un devis par e-mail</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="catalogue" aria-labelledby="catalogue-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Catalogue des prestations</span>
+          <h2 id="catalogue-heading">Un service adapté à votre besoin technique</h2>
+          <p>Filtrez par domaine ou choisissez une prestation pour préparer votre demande d'intervention sur WhatsApp.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filtrer les prestations par domaine">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Toutes (6)</button>
+          <button class="filter-btn" type="button" data-filter="clim" aria-pressed="false">Froid & climatisation</button>
+          <button class="filter-btn" type="button" data-filter="elec" aria-pressed="false">Électricité</button>
+          <button class="filter-btn" type="button" data-filter="rtv" aria-pressed="false">Radio-TV</button>
+          <button class="filter-btn" type="button" data-filter="cam" aria-pressed="false">Vidéosurveillance</button>
+        </div>
+        <div class="catalog-grid" id="serviceGrid">
+          <article class="service-card" data-category="clim">
+            <div>
+              <div class="service-top"><span class="service-code">CLIM-01</span><span class="service-category">Froid & climatisation</span></div>
+              <h3>Entretien et dépannage de climatiseur</h3>
+              <p>Diagnostic et remise en service de votre installation pour un fonctionnement plus régulier.</p>
+              <ul class="checklist"><li>Nettoyage et entretien préventif</li><li>Recherche de fuite et débouchage</li><li>Contrôle et dépannage</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="CLIM-01 — Entretien et dépannage de climatiseur">Demander</button></div>
+          </article>
+          <article class="service-card" data-category="clim">
+            <div>
+              <div class="service-top"><span class="service-code">CLIM-02</span><span class="service-category">Froid & climatisation</span></div>
+              <h3>Installation et contrat d'entretien</h3>
+              <p>Conseil, pose et suivi de climatiseurs pour logements, commerces et bureaux.</p>
+              <ul class="checklist"><li>Étude du besoin et de l'emplacement</li><li>Installation de split</li><li>Entretien périodique sur demande</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="CLIM-02 — Installation et contrat d'entretien">Demander</button></div>
+          </article>
+          <article class="service-card" data-category="elec">
+            <div>
+              <div class="service-top"><span class="service-code">ELEC-01</span><span class="service-category">Électricité bâtiment</span></div>
+              <h3>Dépannage et sécurité électrique</h3>
+              <p>Recherche de panne et vérification des éléments essentiels de votre installation.</p>
+              <ul class="checklist"><li>Dépannage de prises et circuits</li><li>Contrôle du tableau électrique</li><li>Mise à la terre et protection</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="ELEC-01 — Dépannage et sécurité électrique">Demander</button></div>
+          </article>
+          <article class="service-card" data-category="elec">
+            <div>
+              <div class="service-top"><span class="service-code">ELEC-02</span><span class="service-category">Électricité bâtiment</span></div>
+              <h3>Installation et rénovation électrique</h3>
+              <p>Travaux d'électricité pour construction, rénovation ou réaménagement de locaux.</p>
+              <ul class="checklist"><li>Câblage et ajout de circuits</li><li>Éclairage et appareillage</li><li>Rénovation d'installation</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="ELEC-02 — Installation et rénovation électrique">Demander</button></div>
+          </article>
+          <article class="service-card" data-category="rtv">
+            <div>
+              <div class="service-top"><span class="service-code">RTV-01</span><span class="service-category">Électronique radio-TV</span></div>
+              <h3>Diagnostic et réparation radio-TV</h3>
+              <p>Diagnostic en atelier et conseils pour les équipements TV et audio.</p>
+              <ul class="checklist"><li>Diagnostic TV LED et Smart TV</li><li>Réparation et sonorisation</li><li>Pose de support mural</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="RTV-01 — Diagnostic et réparation radio-TV">Demander</button></div>
+          </article>
+          <article class="service-card" data-category="cam">
+            <div>
+              <div class="service-top"><span class="service-code">CAM-01</span><span class="service-category">Vidéosurveillance</span></div>
+              <h3>Installation de caméras de surveillance</h3>
+              <p>Équipement et configuration d'un système de surveillance pour vos espaces.</p>
+              <ul class="checklist"><li>Installation intérieure ou extérieure</li><li>Configuration et mise en service</li><li>Consultation à distance selon équipement</li></ul>
+            </div>
+            <div class="service-footer"><span class="price-label">Tarif<strong>Sur devis</strong></span><button class="btn btn-primary request-service" type="button" data-service="CAM-01 — Installation de caméras de surveillance">Demander</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tracabilite" aria-labelledby="tracabilite-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Organisation et suivi</span>
+          <h2 id="tracabilite-heading">Une intervention suivie de façon claire</h2>
+          <p>Chaque demande commence par un échange pour comprendre le besoin et définir les prochaines étapes.</p>
+        </div>
+        <div class="docs-grid">
+          <article class="doc-card">
+            <div class="doc-head"><h3>Fiche d'intervention terrain</h3></div>
+            <div class="doc-body"><p>Pour les interventions réalisées sur site, les informations utiles sont consignées afin de faciliter le suivi.</p><ul><li>Coordonnées et lieu d'intervention</li><li>Équipement concerné et constat</li><li>Travaux réalisés et observations</li></ul></div>
+          </article>
+          <article class="doc-card">
+            <div class="doc-head"><h3>Suivi atelier technique</h3></div>
+            <div class="doc-body"><p>Pour les équipements pris en charge en atelier, un suivi permet d'identifier le matériel et l'état de la demande.</p><ul><li>Identification de l'appareil déposé</li><li>Diagnostic et réparation convenus</li><li>Reçu d'atelier numéroté</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demande-devis" aria-labelledby="devis-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Demande de devis</span>
+          <h2 id="devis-heading">Décrivez votre besoin, nous préparons votre message</h2>
+          <p>Le formulaire ne transmet aucune donnée à ce site : il prépare un message que vous pourrez relire et envoyer vous-même via WhatsApp.</p>
+        </div>
+        <div class="wizard-layout">
+          <form class="wizard-form" id="requestForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customerName">Votre nom</label>
+                <input class="form-control" id="customerName" name="name" autocomplete="name" placeholder="Nom et prénom">
+              </div>
+              <div class="form-group">
+                <label for="customerPhone">Votre numéro de téléphone</label>
+                <input class="form-control" id="customerPhone" name="phone" type="tel" autocomplete="tel" placeholder="Ex. 07 00 00 00 00">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="serviceSelect">Prestation souhaitée <span aria-hidden="true">*</span></label>
+                <select class="form-control" id="serviceSelect" name="service" required>
+                  <option value="">Choisir une prestation</option>
+                  <option>CLIM-01 — Entretien et dépannage de climatiseur</option>
+                  <option>CLIM-02 — Installation et contrat d'entretien</option>
+                  <option>ELEC-01 — Dépannage et sécurité électrique</option>
+                  <option>ELEC-02 — Installation et rénovation électrique</option>
+                  <option>RTV-01 — Diagnostic et réparation radio-TV</option>
+                  <option>CAM-01 — Installation de caméras de surveillance</option>
+                  <option>Autre demande technique</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="customerZone">Commune / quartier</label>
+                <input class="form-control" id="customerZone" name="zone" autocomplete="address-level2" placeholder="Ex. Cocody, Angré">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="requestDetails">Décrivez brièvement le problème ou le projet</label>
+              <textarea class="form-control" id="requestDetails" name="details" placeholder="Type d'appareil, symptômes, disponibilité…"></textarea>
+              <p class="form-help">Évitez d'inclure des informations confidentielles.</p>
+            </div>
+            <button class="btn btn-primary" type="submit">Mettre à jour le message</button>
+          </form>
+          <aside class="preview-card" aria-labelledby="preview-title">
+            <h3 id="preview-title">Aperçu de votre message</h3>
+            <p class="hint">Vérifiez les informations avant d'ouvrir WhatsApp.</p>
+            <p class="message-preview" id="messagePreview" aria-live="polite"></p>
+            <div class="preview-actions">
+              <a class="btn btn-whatsapp" id="sendWhatsApp" href="https://wa.me/2250758528040" target="_blank" rel="noopener noreferrer">Continuer sur WhatsApp</a>
+              <button class="btn btn-light" id="copyMessage" type="button">Copier le message</button>
+            </div>
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="zones" aria-labelledby="zones-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Zone d'intervention</span>
+          <h2 id="zones-heading">À Abidjan et dans les communes environnantes</h2>
+          <p>Indiquez votre commune ou quartier dans votre message afin de vérifier les disponibilités de déplacement.</p>
+          <div class="zones-wrap" aria-label="Communes desservies">
+            <span class="zone-pill">Treichville</span><span class="zone-pill">Marcory</span><span class="zone-pill">Cocody</span><span class="zone-pill">Koumassi</span><span class="zone-pill">Plateau</span><span class="zone-pill">Yopougon</span><span class="zone-pill">Port-Bouët</span>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h3>Contact direct</h3>
+            <p>Pour une demande de prestation, un renseignement ou la planification d'une intervention, contactez-nous par WhatsApp ou par e-mail.</p>
+            <div class="contact-links">
+              <a class="btn btn-whatsapp" href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%2C%20je%20souhaite%20un%20renseignement." target="_blank" rel="noopener noreferrer">WhatsApp : 07 58 52 80 40</a>
+              <a class="btn btn-outline" href="mailto:Optimus.corporation4@gmail.com">Envoyer un e-mail</a>
+            </div>
+          </article>
+          <article class="contact-card">
+            <h3>Horaires indicatifs</h3>
+            <p>Du lundi au samedi, de 08 h 00 à 18 h 30. Les interventions sont planifiées selon la disponibilité et la zone.</p>
+            <p><strong>Adresse de service :</strong> Abidjan, Côte d'Ivoire</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h2>OPTIMUS.CORPORATION</h2><p>by KF-MULTISERVICESTECHNIQUE<br>Services techniques à Abidjan : climatisation, électricité, radio-TV et vidéosurveillance.</p></div>
+        <div><h2>Navigation</h2><ul class="footer-list"><li><a href="#catalogue">Prestations</a></li><li><a href="#tracabilite">Suivi des interventions</a></li><li><a href="#demande-devis">Demande de devis</a></li><li><a href="#zones">Zones et contact</a></li></ul></div>
+        <div><h2>Nous contacter</h2><ul class="footer-list"><li><a href="https://wa.me/2250758528040" target="_blank" rel="noopener noreferrer">WhatsApp : 07 58 52 80 40</a></li><li><a href="mailto:Optimus.corporation4@gmail.com">Optimus.corporation4@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="currentYear"></span> OPTIMUS.CORPORATION. Tous droits réservés.</span><span>Abidjan, Côte d'Ivoire</span></div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const phoneNumber = "2250758528040";
+      const menuToggle = document.getElementById("menuToggle");
+      const primaryNav = document.getElementById("primaryNav");
+      const requestForm = document.getElementById("requestForm");
+      const serviceSelect = document.getElementById("serviceSelect");
+      const messagePreview = document.getElementById("messagePreview");
+      const sendWhatsApp = document.getElementById("sendWhatsApp");
+      const copyMessage = document.getElementById("copyMessage");
+      const copyFeedback = document.getElementById("copyFeedback");
+
+      const updateMessage = () => {
+        const name = document.getElementById("customerName").value.trim();
+        const phone = document.getElementById("customerPhone").value.trim();
+        const service = serviceSelect.value;
+        const zone = document.getElementById("customerZone").value.trim();
+        const details = document.getElementById("requestDetails").value.trim();
+        const lines = [
+          "Bonjour OPTIMUS.CORPORATION, je souhaite une demande de renseignement/devis.",
+          "",
+          `Prestation : ${service || "à préciser"}`
+        ];
+        if (name) lines.push(`Nom : ${name}`);
+        if (phone) lines.push(`Téléphone : ${phone}`);
+        if (zone) lines.push(`Commune/quartier : ${zone}`);
+        if (details) lines.push(`Détails : ${details}`);
+        const message = lines.join("\n");
+        messagePreview.textContent = message;
+        sendWhatsApp.href = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        copyFeedback.textContent = "";
+      };
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Ouvrir le menu de navigation" : "Fermer le menu de navigation");
+        primaryNav.classList.toggle("is-open", !isOpen);
+      });
+
+      primaryNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          primaryNav.classList.remove("is-open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Ouvrir le menu de navigation");
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && primaryNav.classList.contains("is-open")) {
+          primaryNav.classList.remove("is-open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Ouvrir le menu de navigation");
+          menuToggle.focus();
+        }
+      });
+
+      document.querySelectorAll(".filter-btn").forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+          document.querySelectorAll(".filter-btn").forEach((filterButton) => {
+            filterButton.setAttribute("aria-pressed", String(filterButton === button));
+          });
+          document.querySelectorAll(".service-card").forEach((card) => {
+            card.hidden = filter !== "all" && card.dataset.category !== filter;
+          });
+        });
+      });
+
+      document.querySelectorAll(".request-service").forEach((button) => {
+        button.addEventListener("click", () => {
+          serviceSelect.value = button.dataset.service;
+          updateMessage();
+          document.getElementById("demande-devis").scrollIntoView({ behavior: "smooth" });
+          serviceSelect.focus({ preventScroll: true });
+        });
+      });
+
+      requestForm.addEventListener("input", updateMessage);
+      requestForm.addEventListener("change", updateMessage);
+      requestForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!requestForm.reportValidity()) return;
+        updateMessage();
+        sendWhatsApp.focus();
+      });
+
+      copyMessage.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(messagePreview.textContent);
+          copyFeedback.textContent = "Message copié.";
+        } catch {
+          copyFeedback.textContent = "La copie automatique n'est pas disponible. Sélectionnez et copiez le texte de l'aperçu.";
+        }
+      });
+
+      document.getElementById("currentYear").textContent = String(new Date().getFullYear());
+      updateMessage();
+    })();
+  </script>
+</body>
+</html>
