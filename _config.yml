@@ -1,0 +1,8 @@
+title: OPTIMUS.CORPORATION
+description: >-
+  Froid et climatisation, électricité bâtiment, radio-TV et vidéosurveillance
+  à Abidjan par KF-MULTISERVICESTECHNIQUE.
+lang: fr-CI
+theme: jekyll-theme-slate
+plugins:
+  - jekyll-seo-tag
